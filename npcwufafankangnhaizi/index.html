@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>npc无法反抗女孩子的世界2_互动剧情解析_角色与结局攻略</title>
+<meta name="description" content="npc无法反抗女孩子的世界2专题站：整理剧情脉络、角色关系、分支选择与多结局解析，附新人上手建议与常见问题解答。">
+<meta name="keywords" content="npc无法反抗女孩子的世界2,NP C世界2,互动剧情,角色攻略,多结局">
+<meta name="author" content="npc无法反抗女孩子的世界2专题站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/npc-world-2/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="npc无法反抗女孩子的世界2_互动剧情解析_角色与结局攻略">
+<meta property="og:description" content="npc无法反抗女孩子的世界2剧情脉络、角色关系、分支选择与多结局解析，含新人上手建议与常见问题。">
+<meta property="og:url" content="https://example.com/npc-world-2/">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-dark:#3a2fc4;
+  --brand-light:#ecebff;
+  --accent:#ff6a8b;
+  --ink:#1b1b2f;
+  --ink-soft:#4a4a63;
+  --line:#e2e2ef;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,25,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.nav{margin-left:auto}
+.nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);transition:.2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.1rem;width:42px;height:40px;border-radius:12px;cursor:pointer;
+}
+.nav-toggle:hover{background:#dedbff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(91,75,255,.22),transparent 60%),
+    radial-gradient(700px 400px at 88% 0%,rgba(255,106,139,.20),transparent 60%),
+    linear-gradient(180deg,#f2f3ff 0%,#f9f9ff 70%,#ffffff 100%);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--brand-dark);background:var(--brand-light);padding:.3rem .7rem;border-radius:999px;
+  font-weight:600;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin:.8rem 0 .6rem}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.08rem);color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.35rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn.ghost:hover{background:var(--brand-light)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.badge-float{
+  position:absolute;bottom:-16px;left:-10px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  max-width:70%;
+}
+.badge-float strong{color:var(--brand-dark);display:block;font-size:.95rem}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;margin-top:2rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .5rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag-label{
+  font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--accent);
+  text-transform:uppercase;
+}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 4px 18px rgba(30,25,90,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfcaff}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .num{
+  display:inline-flex;width:34px;height:34px;border-radius:10px;align-items:center;justify-content:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.4rem;
+}
+.card img{border-radius:12px;margin-bottom:.8rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-wrap input{
+  flex:1;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(91,75,255,.15)}
+.filter-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.no-result{
+  display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+
+/* character cards */
+.char-card{display:flex;flex-direction:column}
+.char-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-soft);margin-top:.7rem}
+.char-meta span{background:var(--bg);border:1px solid var(--line);padding:.15rem .55rem;border-radius:999px}
+.char-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .75rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.3rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem .9rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.05rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* quotes */
+.quote-band{
+  background:linear-gradient(135deg,#221f4d,#3a2fc4 65%,#5b4bff);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.quote-band p{margin:0;font-size:clamp(1rem,2vw,1.2rem);line-height:1.8}
+.quote-band small{display:block;margin-top:.7rem;opacity:.75}
+.quote-band .btn{background:#fff;color:var(--brand-dark)}
+.quote-band .btn:hover{background:#e9e7ff}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.faq-item[data-open="true"] .mark{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.95rem;
+}
+.faq-item[data-open="true"] .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* newsletter / footer */
+.footer{
+  background:#191733;color:#c9c7e6;margin-top:2rem;padding:2.6rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer a{color:#c9c7e6}
+.footer a:hover{color:#fff}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#9d9ac4;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#191733;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .quote-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding:2.2rem 0 2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .badge-float{position:static;margin-top:.8rem;max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>npc无法反抗女孩子的世界2</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">作品概览</a></li>
+        <li><a href="#story">剧情脉络</a></li>
+        <li><a href="#roles">角色图鉴</a></li>
+        <li><a href="#routes">分支与结局</a></li>
+        <li><a href="#guide">上手建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">互动剧情专题</span>
+        <h1>npc无法反抗女孩子的世界2：把选择权交给玩家的世界叙事</h1>
+        <p class="lead">在 npc无法反抗女孩子的世界2 里，剧情不再是单向阅读，而是一张由角色态度、信任值与选择顺序共同编织的网。本页整理主线节奏、关键人物、分支触发点与多结局条件，帮助新玩家快速上手，也给二周目玩家一份清晰的对照清单。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#story">查看剧情脉络</a>
+          <a class="btn ghost" href="#roles">进入角色图鉴</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="npc无法反抗女孩子的世界2 的夜色都市场景与互动界面氛围" loading="lazy" width="900" height="675">
+        <div class="badge-float">
+          <strong>7 条主线分支</strong>
+          npc无法反抗女孩子的世界2 中可回溯的关键节点汇总
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>12</b><span>可攻略主要角色</span></div>
+        <div class="stat" role="listitem"><b>34</b><span>章节与支线事件</span></div>
+        <div class="stat" role="listitem"><b>5</b><span>常规结局方向</span></div>
+        <div class="stat" role="listitem"><b>约 18h</b><span>完整通关时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">作品概览</span>
+        <h2>npc无法反抗女孩子的世界2 是一款怎样的互动剧情作品</h2>
+        <p>它延续了初代的世界观设定，却在叙事结构、角色关系和选择反馈上做了更细的处理。玩家扮演一个在规则内行动受限的 NPC，需要依靠观察、对话节奏与时机判断，去理解每一位角色的真实意图。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>规则先行的世界设定</h3>
+          <p>npc无法反抗女孩子的世界2 把“限制”写成机制而不是旁白。角色对玩家的态度会形成可读的反馈，玩家的每一次回应都会在该角色的记忆里留下痕迹，并在后续章节以不同形式回响。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>多视角的叙事结构</h3>
+          <p>主线以玩家的第一视角推进，支线则切换至旁观视角。同一件事在不同视角下呈现出的信息差，是本作最值得反复推敲的部分，也是 npc无法反抗女孩子的世界2 讨论度最高的设计之一。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>克制的情绪表达</h3>
+          <p>作品很少使用夸张的演出，而是通过环境音、停顿和短句来推进情绪。角色对话长度普遍控制在三行以内，留白反而让玩家的判断承担了更多重量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">剧情脉络</span>
+        <h2>从序章到终章：npc无法反抗女孩子的世界2 的五个阶段</h2>
+        <p>把主线拆成五段来看，会更清楚哪些选择真正影响走向，哪些只是在补充人物底色。下列阶段名称为便于定位的行内说法，不改变作品原有章节顺序。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <h3>阶段一：规则认知（第 1–5 章）</h3>
+          <p>开场用一次完整的日常循环交代世界规则：玩家能做什么、不能做什么、被拒绝时会发生什么。此阶段建议不要急于推进主线，优先和三位“观察者”角色完成初次对话，能提前解锁后续的对话选项。</p>
+        </li>
+        <li>
+          <h3>阶段二：信任建立（第 6–13 章）</h3>
+          <p>信任值系统在此阶段正式生效。npc无法反抗女孩子的世界2 在这里设置了一个容易忽略的陷阱：连续给出顺从回答会快速提升表层好感，但会压低“坦诚度”，导致部分角色在后期无法进入深层支线。</p>
+        </li>
+        <li>
+          <h3>阶段三：信息差爆发（第 14–21 章）</h3>
+          <p>同一事件的双视角开始交错呈现。建议在这一阶段保留至少一次存档，因为第 18 章的三选一会同时影响两条支线的开启资格，是整部作品回溯成本最高的节点。</p>
+        </li>
+        <li>
+          <h3>阶段四：冲突升级（第 22–29 章）</h3>
+          <p>角色之间的矛盾不再由玩家单方面化解，一些选择会带来明确的对立后果。此阶段的关键不是“选对”，而是让玩家的立场在前后文保持一致，npc无法反抗女孩子的世界2 的评分系统更看重一致性而非单次结果。</p>
+        </li>
+        <li>
+          <h3>阶段五：收束与回响（第 30–34 章）</h3>
+          <p>终章会根据累计的态度倾向组合出不同结局。注意部分角色在终章前会最后一次询问你对此前事件的看法，回答与历史选择矛盾时，会触发独有的“分歧结局”。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section id="roles">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">角色图鉴</span>
+        <h2>角色图鉴：npc无法反抗女孩子的世界2 中值得优先了解的人物</h2>
+        <p>使用下方标签筛选或搜索框查找角色，可以按定位、所属支线与互动深度快速定位。点赞与收藏为你提供个人化的追踪标记。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="chips" role="group" aria-label="角色标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="主线" aria-pressed="false">主线</button>
+          <button class="chip" type="button" data-tag="支线" aria-pressed="false">支线</button>
+          <button class="chip" type="button" data-tag="观察者" aria-pressed="false">观察者</button>
+          <button class="chip" type="button" data-tag="关键" aria-pressed="false">关键剧情</button>
+        </div>
+        <div class="search-wrap">
+          <input id="roleSearch" type="search" placeholder="搜索角色名或关键词，如：信任、书店" aria-label="搜索角色">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 位角色。</p>
+
+      <div class="grid-3" id="roleGrid">
+
+        <article class="card char-card" data-tags="主线 关键" data-name="白川栞 书店 信任 冷静">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="npc无法反抗女孩子的世界2 角色白川栞在书店值守的日常场景" loading="lazy" width="600" height="375">
+          <h3>白川栞 · 旧书店的守夜人</h3>
+          <p>主线中最早出现的引导型角色，说话简短、判断准确。她不会主动解释规则，但每句提示都对应后续的关键分支。提高坦诚度是与她建立深层关系的前提。</p>
+          <div class="char-meta"><span>主线</span><span>关键剧情</span><span>信任值敏感</span></div>
+          <div class="char-actions">
+            <button class="icon-btn like-btn" type="button" data-count="128" aria-pressed="false">♡ 点赞 <b>128</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="主线 观察者" data-name="桐生玲 天台 观察 记录">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70" alt="npc无法反抗女孩子的世界2 角色桐生玲在天台记录信息的侧影" loading="lazy" width="600" height="375">
+          <h3>桐生玲 · 记录者</h3>
+          <p>她把所有人的行为都记在本子上，包括玩家自己。她的支线奖励是“事件索引”，能显示当前章节尚未触发的分支，对收集型玩家价值极高。</p>
+          <div class="char-meta"><span>主线</span><span>观察者</span><span>信息解锁</span></div>
+          <div class="char-actions">
+            <button class="icon-btn like-btn" type="button" data-count="96" aria-pressed="false">♡ 点赞 <b>96</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="支线 关键" data-name="久我明日香 咖啡店 争执 立场">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="npc无法反抗女孩子的世界2 角色久我明日香在咖啡店窗边的对话画面" loading="lazy" width="600" height="375">
+          <h3>久我明日香 · 咖啡店的对话者</h3>
+          <p>她的支线围绕一次分歧展开，玩家需要在“维持表面和谐”与“说出真实想法”之间做选择。前者更安全，后者才能开出她独有的终章回应。</p>
+          <div class="char-meta"><span>支线</span><span>关键剧情</span><span>立场判定</span></div>
+          <div class="char-actions">
+            <button class="icon-btn like-btn" type="button" data-count="74" aria-pressed="false">♡ 点赞 <b>74</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="支线 观察者" data-name="坂口遥 车站 末班车 观察">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70" alt="npc无法反抗女孩子的世界2 角色坂口遥在车站站台等待末班车" loading="lazy" width="600" height="375">
+          <h3>坂口遥 · 站台的旁观者</h3>
+          <p>她在多个章节只出现几十秒，但每一次出现都对应主线的一次转折。完成她的三次偶遇条件后，会解锁一段与其他角色视角完全不同的补充剧情。</p>
+          <div class="char-meta"><span>支线</span><span>观察者</span><span>隐藏触发</span></div>
+          <div class="char-actions">
+            <button class="icon-btn like-btn" type="button" data-count="58" aria-pressed="false">♡ 点赞 <b>58</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="主线 关键" data-name="东条美咲 学生会 规则 冲突">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="npc无法反抗女孩子的世界2 角色东条美咲在走廊讨论规则的场景" loading="lazy" width="600" height="375">
+          <h3>东条美咲 · 规则的制定方</h3>
+          <p>她是世界规则最直接的代言人，也是玩家前期压力来源。与其对抗不如学会读她的语气变化，在第二次面谈中选择“复述规则”而非“质疑规则”，能显著降低后期的对立强度。</p>
+          <div class="char-meta"><span>主线</span><span>关键剧情</span><span>高风险</span></div>
+          <div class="char-actions">
+            <button class="icon-btn like-btn" type="button" data-count="143" aria-pressed="false">♡ 点赞 <b>143</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card char-card" data-tags="支线" data-name="水野千夏 旧校舍 温柔 支线">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=70" alt="npc无法反抗女孩子的世界2 角色水野千夏在旧校舍走廊的回忆场景" loading="lazy" width="600" height="375">
+          <h3>水野千夏 · 旧校舍的回忆</h3>
+          <p>她的支线节奏最慢，却也是情绪密度最高的一段。推荐在第 20 章前后集中推进，过早进入会因信息不足而错过她对整个世界观的关键补充说明。</p>
+          <div class="char-meta"><span>支线</span><span>情绪主线</span><span>慢节奏</span></div>
+          <div class="char-actions">
+            <button class="icon-btn like-btn" type="button" data-count="87" aria-pressed="false">♡ 点赞 <b>87</b></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的角色，试试更换关键词，或点击“全部”查看完整图鉴。</div>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section id="routes">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">分支与结局</span>
+        <h2>分支触发条件与结局方向对照</h2>
+        <p>npc无法反抗女孩子的世界2 的结局并非单一变量决定，而是由态度一致性、关键节点选择与支线完成度共同加权。以下为主流玩法中较为稳定的思路，供参考而非唯一答案。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>一致立场线</h3>
+          <p>整周目保持同一立场，不因短期好感而改变回答方式。这条线解锁的结局侧重世界规则的延续，是 npc无法反抗女孩子的世界2 中最被推荐的首次通关路线，剧情解释也最完整。</p>
+        </article>
+        <article class="card">
+          <h3>坦诚分歧线</h3>
+          <p>在至少三处关键对话中选择说出与历史行为矛盾的想法。此路线会触发独有的分歧结局，并补充两位角色的隐藏背景，适合二周目追求信息完整度的玩家。</p>
+        </article>
+        <article class="card">
+          <h3>观察者全收集线</h3>
+          <p>以桐生玲与坂口遥的支线为核心，尽早完成事件索引。收集完成后终章会出现一段其他路线没有的旁白式结尾，被视为本作叙事设计的点睛之一。</p>
+        </article>
+        <article class="card">
+          <h3>平静收束线</h3>
+          <p>不刻意追求任何角色的深层关系，保持低冲突互动。此路线节奏平稳，适合希望以旁观视角理解 npc无法反抗女孩子的世界2 世界观的玩家。</p>
+        </article>
+      </div>
+
+      <div class="quote-band" style="margin-top:1.8rem">
+        <div>
+          <p>“把限制当成设定读，还是当成问题读，会走向两种完全不同的体验。”—— npc无法反抗女孩子的世界2 的叙事核心，恰恰藏在这句反复出现的提示里。</p>
+          <small>以上内容为该专题站的剧情解读整理</small>
+        </div>
+        <button class="btn" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">上手建议</span>
+        <h2>新人上手建议：少走弯路的五个习惯</h2>
+        <p>这些习惯能明显降低 npc无法反抗女孩子的世界2 的前期挫败感，同时保留探索空间，避免被固定攻略框死。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>先读环境，再选对话</h3>
+          <p>场景里的物件与角色站位往往提前暗示了对方的情绪状态，先观察再选择，会让对话更贴合当下情境。</p>
+        </article>
+        <article class="card">
+          <h3>每个大章留一次存档</h3>
+          <p>尤其在接取支线入口前手动存档。npc无法反抗女孩子的世界2 的部分触发窗口只存在一次，错过需要整章回溯。</p>
+        </article>
+        <article class="card">
+          <h3>记住“坦诚度”不显示</h3>
+          <p>这是隐藏数值，只通过角色回应的细节变化体现。连续顺从虽然安全，但会让深层对话选项长时间无法出现。</p>
+        </article>
+        <article class="card">
+          <h3>支线别拖到后期</h3>
+          <p>部分支线在第 24 章后会被主线事件覆盖入口。推荐在第 13 章与第 21 章两个节点各做一次支线清理。</p>
+        </article>
+        <article class="card">
+          <h3>关注音效而非文本</h3>
+          <p>环境音的变化经常先于文本提示出现。听到音效切换时，通常意味着当前对话存在隐藏分支。</p>
+        </article>
+        <article class="card">
+          <h3>二周目关掉提示</h3>
+          <p>熟悉流程后关闭辅助提示，能感受到本作在信息差设计上的真正用意，这也是很多玩家重玩 npc无法反抗女孩子的世界2 的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">常见问题</span>
+        <h2>npc无法反抗女孩子的世界2 常见问题解答</h2>
+        <p>点击问题即可展开答案。内容依据玩家反馈与流程实测整理，随版本更新可能略有变化。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">一周目需要多少小时才能看到结局？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>专注主线约 14 至 18 小时，若清理主要支线，通常会延长到 22 小时左右。npc无法反抗女孩子的世界2 的支线收益较高，建议至少完成观察者相关支线再进入终章。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">坦诚度是隐藏数值吗，怎么看？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>界面中不直接显示。可以通过角色回应的长短、是否出现反问来间接判断。若长时间只有简短回应，通常说明坦诚度偏低。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">错过一次分支事件后还能补救吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分支线只有一个触发窗口，错过需要回溯到对应章节。建议在第 13 章和第 21 章各保存一次独立存档，能覆盖绝大多数回退需求。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">npc无法反抗女孩子的世界2 有几条结局方向？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规结局方向为五条，另有若干基于特定条件触发的细则差异。它们共享终章的框架，但在旁白与收束方式上各自独立。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">本页的角色资料会持续更新吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。本专题站将按照版本节奏补充角色支线细节、分支条件与流程说明，最近一次整理时间为 2026 年 12 月 3 日。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关于 npc无法反抗女孩子的世界2 专题站</h3>
+        <p style="margin:0;font-size:.92rem">本站专注整理 npc无法反抗女孩子的世界2 的剧情脉络、角色图鉴与分支说明，所有解读均为玩家视角的内容整理，用于帮助同好更快理解作品结构与叙事意图。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">作品概览</a></li>
+          <li><a href="#story">剧情脉络</a></li>
+          <li><a href="#roles">角色图鉴</a></li>
+          <li><a href="#routes">分支与结局</a></li>
+          <li><a href="#guide">上手建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词速览</h3>
+        <ul>
+          <li>互动剧情解析</li>
+          <li>角色关系图谱</li>
+          <li>多结局条件</li>
+          <li>信任值与坦诚度</li>
+          <li>新人上手路线</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 npc无法反抗女孩子的世界2 专题站 · 内容仅供交流参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"npc无法反抗女孩子的世界2",
+  "alternateName":"npc无法反抗女孩子的世界2 互动剧情专题",
+  "url":"https://example.com/npc-world-2/",
+  "description":"npc无法反抗女孩子的世界2 剧情脉络、角色关系、分支选择与多结局解析专题站。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"npc无法反抗女孩子的世界2 专题站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"一周目需要多少小时才能看到结局？","acceptedAnswer":{"@type":"Answer","text":"专注主线约 14 至 18 小时，清理主要支线通常延长到 22 小时左右。"}},
+    {"@type":"Question","name":"坦诚度是隐藏数值吗，怎么看？","acceptedAnswer":{"@type":"Answer","text":"界面中不直接显示，可通过角色回应的长短与是否反问来间接判断。"}},
+    {"@type":"Question","name":"错过一次分支事件后还能补救吗？","acceptedAnswer":{"@type":"Answer","text":"部分支线只有一个触发窗口，错过需回溯章节，建议关键章节保存独立存档。"}},
+    {"@type":"Question","name":"npc无法反抗女孩子的世界2 有几条结局方向？","acceptedAnswer":{"@type":"Answer","text":"常规结局方向为五条，另有若干基于特定条件触发的细则差异。"}},
+    {"@type":"Question","name":"本页的角色资料会持续更新吗？","acceptedAnswer":{"@type":"Answer","text":"会，本站按版本节奏补充支线细节与分支说明，最近整理时间为 2026 年 12 月 3 日。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 110, idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= y) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 角色筛选：标签 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('roleSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .char-card'));
+  var noResult = document.getElementById('noResult');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = q === '' || text.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 位角色' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var favBtn = card.querySelector('.fav-btn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+        var numEl = likeBtn.querySelector('b');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        var now = pressed ? base : base + 1;
+        likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        numEl.textContent = now;
+        likeBtn.innerHTML = (pressed ? '♡ 点赞 ' : '♥ 已赞 ') + '<b>' + now + '</b>';
+        toast(pressed ? '已取消点赞' : '感谢点赞，已记录');
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+        favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        favBtn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+        toast(pressed ? '已取消收藏' : '已加入收藏');
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('本页链接已复制'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+})();
+</script>
+</body>
+</html>
